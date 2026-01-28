@@ -1,0 +1,38 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE（按需取消注释以忽略本地配置）
+# .idea
+# *.swp
+# *.swo
+# .vscode/*
+# !.vscode/extensions.json
+# !.vscode/settings.json
+
+# Build / type cache（TypeScript、Nuxt 生成等）
+*.tsbuildinfo
